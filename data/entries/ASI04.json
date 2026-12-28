@@ -742,12 +742,6 @@
   ],
   "incidents": [
     {
-      "name": "org.nokogiri:nekohtml vulnerable to Uncontrolled Resource Consumption",
-      "url": "https://emmanuelgjr.github.io/genai_incidents/incident/INC-00010.html",
-      "year": 2023,
-      "incident_id": "INC-00010"
-    },
-    {
       "name": "AnythingLLM Multiple CVEs",
       "url": "https://emmanuelgjr.github.io/genai_incidents/incident/INC-00627.html",
       "year": 2026,
@@ -772,40 +766,16 @@
       "incident_id": "INC-00834"
     },
     {
-      "name": "CrewAI Critical Vulnerabilities (CVE-2026-2275 et al.)",
-      "url": "https://emmanuelgjr.github.io/genai_incidents/incident/INC-00860.html",
-      "year": 2026,
-      "incident_id": "INC-00860"
-    },
-    {
       "name": "EchoLeak — zero-click Microsoft Copilot data exfiltration via email prompt injection",
       "url": "https://emmanuelgjr.github.io/genai_incidents/incident/INC-00924.html",
       "year": 2026,
       "incident_id": "INC-00924"
     },
     {
-      "name": "Flowise v3.0.1 < 3.0.8 and all versions after with 'ALLOW_BUILTIN_DEP' enabled contain an authenticated remote code execution vulnerability and node VM sandbox escape due to ins...",
-      "url": "https://emmanuelgjr.github.io/genai_incidents/incident/INC-01015.html",
-      "year": 2025,
-      "incident_id": "INC-01015"
-    },
-    {
       "name": "GlassWorm supply chain — 72 malicious VSCode extensions, 9 million installs",
       "url": "https://emmanuelgjr.github.io/genai_incidents/incident/INC-01092.html",
       "year": 2026,
       "incident_id": "INC-01092"
-    },
-    {
-      "name": "LangChain LLMMathChain prompt-injection RCE via Python exec",
-      "url": "https://emmanuelgjr.github.io/genai_incidents/incident/INC-01291.html",
-      "year": 2023,
-      "incident_id": "INC-01291"
-    },
-    {
-      "name": "Langflow Unauthenticated RCE (CVE-2026-33017)",
-      "url": "https://emmanuelgjr.github.io/genai_incidents/incident/INC-01298.html",
-      "year": 2026,
-      "incident_id": "INC-01298"
     },
     {
       "name": "LiteLLM PyPI supply chain backdoor — TeamPCP campaign compromises 3.4M daily downloads",
@@ -826,46 +796,10 @@
       "incident_id": "INC-01391"
     },
     {
-      "name": "Microsoft 365 Copilot XPIA phishing — attacker-shaped email summaries via hidden instructions",
-      "url": "https://emmanuelgjr.github.io/genai_incidents/incident/INC-01429.html",
-      "year": 2026,
-      "incident_id": "INC-01429"
-    },
-    {
-      "name": "Microsoft Semantic Kernel RCE (CVE-2026-26030)",
-      "url": "https://emmanuelgjr.github.io/genai_incidents/incident/INC-01440.html",
-      "year": 2026,
-      "incident_id": "INC-01440"
-    },
-    {
-      "name": "n8n Unauthenticated RCE \"Ni8mare\" (CVE-2026-21858)",
-      "url": "https://emmanuelgjr.github.io/genai_incidents/incident/INC-01471.html",
-      "year": 2026,
-      "incident_id": "INC-01471"
-    },
-    {
-      "name": "OpenClaw AI agent security crisis — 138 CVEs in 63 days, 341 malicious marketplace skills",
-      "url": "https://emmanuelgjr.github.io/genai_incidents/incident/INC-01589.html",
-      "year": 2026,
-      "incident_id": "INC-01589"
-    },
-    {
-      "name": "PraisonAI Quadruple CVE Disclosure",
-      "url": "https://emmanuelgjr.github.io/genai_incidents/incident/INC-01666.html",
-      "year": 2026,
-      "incident_id": "INC-01666"
-    },
-    {
       "name": "Anyscale Ray LFI via /static/ directory (missing authorization)",
       "url": "https://emmanuelgjr.github.io/genai_incidents/incident/INC-01723.html",
       "year": 2023,
       "incident_id": "INC-01723"
-    },
-    {
-      "name": "SGLang Triple RCE (CVE-2026-3059, CVE-2026-3060, CVE-2026-3989)",
-      "url": "https://emmanuelgjr.github.io/genai_incidents/incident/INC-01769.html",
-      "year": 2026,
-      "incident_id": "INC-01769"
     },
     {
       "name": "VS Code Forks OpenVSX Extension Recommendations Supply Chain Risk",
@@ -904,18 +838,6 @@
       "incident_id": "INC-02324"
     },
     {
-      "name": "Claude Code DNS Exfiltration (CVE-2025-55284)",
-      "url": "https://emmanuelgjr.github.io/genai_incidents/incident/INC-02435.html",
-      "year": 2025,
-      "incident_id": "INC-02435"
-    },
-    {
-      "name": "Vulnerable juju hook tool abstract UNIX domain socket",
-      "url": "https://emmanuelgjr.github.io/genai_incidents/incident/INC-02443.html",
-      "year": 2024,
-      "incident_id": "INC-02443"
-    },
-    {
       "name": "Claude Skills Data Exfiltration",
       "url": "https://emmanuelgjr.github.io/genai_incidents/incident/INC-02450.html",
       "year": 2025,
@@ -944,36 +866,6 @@
       "url": "https://emmanuelgjr.github.io/genai_incidents/incident/INC-02467.html",
       "year": 2025,
       "incident_id": "INC-02467"
-    },
-    {
-      "name": "Dify SSRF via RemoteFileUploadApi (CVE-2025-56520)",
-      "url": "https://emmanuelgjr.github.io/genai_incidents/incident/INC-02514.html",
-      "year": 2025,
-      "incident_id": "INC-02514"
-    },
-    {
-      "name": "Dify Unauthenticated Information Disclosure (CVE-2025-63387)",
-      "url": "https://emmanuelgjr.github.io/genai_incidents/incident/INC-02515.html",
-      "year": 2025,
-      "incident_id": "INC-02515"
-    },
-    {
-      "name": "EscapeRoute -- Anthropic Filesystem MCP Sandbox Escape (CVE-2025-53109 & CVE-2025-53110)",
-      "url": "https://emmanuelgjr.github.io/genai_incidents/incident/INC-02546.html",
-      "year": 2025,
-      "incident_id": "INC-02546"
-    },
-    {
-      "name": "ForcedLeak — Salesforce Agentforce indirect prompt injection exfiltrates CRM data",
-      "url": "https://emmanuelgjr.github.io/genai_incidents/incident/INC-02590.html",
-      "year": 2025,
-      "incident_id": "INC-02590"
-    },
-    {
-      "name": "Framelink Figma MCP RCE",
-      "url": "https://emmanuelgjr.github.io/genai_incidents/incident/INC-02592.html",
-      "year": 2025,
-      "incident_id": "INC-02592"
     },
     {
       "name": "GitHub Copilot & Cursor Code-Agent Exploit",
@@ -1010,12 +902,6 @@
       "url": "https://emmanuelgjr.github.io/genai_incidents/incident/INC-02849.html",
       "year": 2025,
       "incident_id": "INC-02849"
-    },
-    {
-      "name": "MCP OAuth Response Exploit",
-      "url": "https://emmanuelgjr.github.io/genai_incidents/incident/INC-02871.html",
-      "year": 2025,
-      "incident_id": "INC-02871"
     },
     {
       "name": "MCP tool poisoning — hidden instructions in Model Context Protocol tool descriptions",
@@ -1058,12 +944,6 @@
       "url": "https://emmanuelgjr.github.io/genai_incidents/incident/INC-03211.html",
       "year": 2025,
       "incident_id": "INC-03211"
-    },
-    {
-      "name": "Visual Studio Code & Agentic AI workflows RCE",
-      "url": "https://emmanuelgjr.github.io/genai_incidents/incident/INC-03334.html",
-      "year": 2025,
-      "incident_id": "INC-03334"
     },
     {
       "name": "WhatsApp MCP tool poisoning — hidden instructions exfiltrate entire message history",
